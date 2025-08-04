@@ -1,0 +1,142 @@
+[
+    {
+        "nombre": "Ordenar la cama",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 10,
+        "lugar": "cuarto",
+        "prioridad": 3,
+        "bloque_horario": "mañana",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Desayunar",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 20,
+        "lugar": "cocina",
+        "prioridad": 3,
+        "bloque_horario": "mañana",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Lavar trastes (desayuno)",
+        "frecuencia": "diaria",
+        "esfuerzo": 2,
+        "duracion": 15,
+        "lugar": "cocina",
+        "prioridad": 2,
+        "bloque_horario": "mañana",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Ir al trabajo",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 20,
+        "lugar": "transporte",
+        "prioridad": 3,
+        "bloque_horario": "mañana_fin",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Comer (cena)",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 30,
+        "lugar": "cocina",
+        "prioridad": 3,
+        "bloque_horario": "tarde_inicio",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Lavar trastes (cena)",
+        "frecuencia": "diaria",
+        "esfuerzo": 2,
+        "duracion": 15,
+        "lugar": "cocina",
+        "prioridad": 2,
+        "bloque_horario": "tarde_inicio",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Limpieza general de cocina",
+        "frecuencia": "semanal",
+        "esfuerzo": 4,
+        "duracion": 75,
+        "lugar": "cocina",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "fin_de_semana"
+    },
+    {
+        "nombre": "Lavar ropa",
+        "frecuencia": "semanal",
+        "esfuerzo": 3,
+        "duracion": 90,
+        "lugar": "lavanderia",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "fin_de_semana"
+    },
+    {
+        "nombre": "Limpiar baños",
+        "frecuencia": "quincenal",
+        "esfuerzo": 5,
+        "duracion": 45,
+        "lugar": "baño",
+        "prioridad": 1,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "fin_de_semana"
+    },
+    {
+        "nombre": "Pagar cuentas y revisar presupuesto",
+        "frecuencia": "mensual",
+        "esfuerzo": 1,
+        "duracion": 30,
+        "lugar": "oficina",
+        "prioridad": 3,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Ejercicio",
+        "frecuencia": "diaria",
+        "esfuerzo": 4,
+        "duracion": 45,
+        "lugar": "gimnasio",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Organizar correo y escritorio",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 20,
+        "lugar": "oficina",
+        "prioridad": 1,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Preparar almuerzo del día siguiente",
+        "frecuencia": "diaria",
+        "esfuerzo": 2,
+        "duracion": 25,
+        "lugar": "cocina",
+        "prioridad": 3,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Leer un capítulo de un libro",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 30,
+        "lugar": "cuarto",
+        "prioridad": 1,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    }
+]

@@ -1,0 +1,15 @@
+nombre,frecuencia,esfuerzo,duracion,lugar,prioridad,bloque_horario,tipo_dia
+Ordenar la cama,diaria,1,10,cuarto,3,mañana,cualquier_dia
+Desayunar,diaria,1,20,cocina,3,mañana,cualquier_dia
+Lavar trastes (desayuno),diaria,2,15,cocina,2,mañana,cualquier_dia
+Ir al trabajo,diaria,1,20,transporte,3,mañana_fin,entre_semana
+Comer (cena),diaria,1,30,cocina,3,tarde_inicio,cualquier_dia
+Lavar trastes (cena),diaria,2,15,cocina,2,tarde_inicio,cualquier_dia
+Limpieza general de cocina,semanal,4,75,cocina,2,cualquiera,fin_de_semana
+Lavar ropa,semanal,3,90,lavanderia,2,cualquiera,fin_de_semana
+Limpiar baños,quincenal,5,45,baño,1,cualquiera,fin_de_semana
+Pagar cuentas y revisar presupuesto,mensual,1,30,oficina,3,cualquiera,entre_semana
+Ejercicio,diaria,4,45,gimnasio,2,cualquiera,entre_semana
+Organizar correo y escritorio,diaria,1,20,oficina,1,cualquiera,entre_semana
+Preparar almuerzo del día siguiente,diaria,2,25,cocina,3,cualquiera,entre_semana
+Leer un capítulo de un libro,diaria,1,30,cuarto,1,cualquiera,entre_semana
