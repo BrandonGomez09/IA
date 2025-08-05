@@ -6,7 +6,7 @@
         "duracion": 10,
         "lugar": "cuarto",
         "prioridad": 3,
-        "bloque_horario": "mañana",
+        "bloque_horario": "cualquiera",
         "tipo_dia": "cualquier_dia"
     },
     {
@@ -16,7 +16,7 @@
         "duracion": 20,
         "lugar": "cocina",
         "prioridad": 3,
-        "bloque_horario": "mañana",
+        "bloque_horario": "cualquiera",
         "tipo_dia": "cualquier_dia"
     },
     {
@@ -26,7 +26,7 @@
         "duracion": 15,
         "lugar": "cocina",
         "prioridad": 2,
-        "bloque_horario": "mañana",
+        "bloque_horario": "cualquiera",
         "tipo_dia": "cualquier_dia"
     },
     {
@@ -36,7 +36,7 @@
         "duracion": 20,
         "lugar": "transporte",
         "prioridad": 3,
-        "bloque_horario": "mañana_fin",
+        "bloque_horario": "cualquiera",
         "tipo_dia": "entre_semana"
     },
     {
@@ -46,7 +46,7 @@
         "duracion": 30,
         "lugar": "cocina",
         "prioridad": 3,
-        "bloque_horario": "tarde_inicio",
+        "bloque_horario": "cualquiera",
         "tipo_dia": "cualquier_dia"
     },
     {
@@ -56,7 +56,7 @@
         "duracion": 15,
         "lugar": "cocina",
         "prioridad": 2,
-        "bloque_horario": "tarde_inicio",
+        "bloque_horario": "cualquiera",
         "tipo_dia": "cualquier_dia"
     },
     {
