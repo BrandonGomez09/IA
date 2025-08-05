@@ -4,7 +4,7 @@ import json
 def get_default_availability():
     """Retorna los horarios por defecto."""
     return {
-        "hora_inicio_manana": "06:00",
+        "hora_inicio_manana": "05:00",
         "hora_fin_manana": "08:00",
         "hora_inicio_tarde": "16:00",
         "hora_fin_tarde": "22:00"

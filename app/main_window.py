@@ -98,12 +98,19 @@ class TaskFitApp:
         self.tabla.pack(fill="both", padx=5, pady=5)
 
     def add_task(self):
+         # Se activa cuando el usuario hace clic en "Añadir Tarea".
         try:
+            # Recoge los datos de los campos de texto y combos de la UI.
+            # Crea un objeto 'Tarea' con esos datos.
             tarea = Tarea(self.nombre_entry.get(), self.frecuencia_combo.get(), self.esfuerzo_entry.get(), self.duracion_entry.get(), self.lugar_entry.get(), self.prioridad_entry.get(), bloque_horario=self.bloque_combo.get(), tipo_dia=self.tipo_dia_combo.get())
-            self.planner.todas_las_tareas.append(tarea); self.update_task_listbox()
+            # Añade la nueva tarea a la lista de tareas del planificador.
+            self.planner.todas_las_tareas.append(tarea); 
+             # Actualiza la lista visual en la UI.
+            self.update_task_listbox()
         except Exception as e: messagebox.showerror("Error de Entrada", f"Por favor, verifica los datos de la tarea: {e}")
     
     def update_task_listbox(self):
+         # Borra y vuelve a dibujar la lista de tareas en la UI.
         self.task_listbox.delete(0, tk.END)
         for task in sorted(self.planner.todas_las_tareas, key=lambda t: t.nombre):
             tipo_bloque_map = {'cualquiera': 'Flex', 'mañana_fin': 'Límite', 'tarde_inicio': 'Límite', 'mañana': 'Fija'}; tipo_bloque = tipo_bloque_map.get(task.bloque_horario, 'Fija')
@@ -111,19 +118,29 @@ class TaskFitApp:
             self.task_listbox.insert(tk.END, f"[{tipo_bloque} - {tipo_dia}] {task.nombre}")
 
     def cargar_tareas_iniciales(self):
-        if not os.path.exists(self.tasks_dataset_path): create_default_dataset(self.tasks_dataset_path)
-        self.load_tasks(self.tasks_dataset_path)
+        # Al iniciar, no cargamos ninguna tarea por defecto para permitir al usuario
+        # crear su propio conjunto de datos desde cero.
+        if not os.path.exists(self.tasks_dataset_path):
+            create_default_dataset(self.tasks_dataset_path) # Crea el archivo con datos por defecto la primera vez
+        
+        # Ahora, en lugar de cargar, simplemente inicializamos la lista vacía.
+        self.planner.todas_las_tareas = []
+        self.update_task_listbox()
 
     def save_tasks(self):
+        # Permite al usuario guardar su lista actual de tareas en un archivo JSON.
         filepath = filedialog.asksaveasfilename(defaultextension=".json", filetypes=[("JSON files", "*.json")], initialfile="tasks.json")
         if not filepath: return
         try:
+            # IMPORTANTE: Convierte la lista de objetos 'Tarea' a una lista de diccionarios,
+            # que es el formato que JSON puede entender.
             tasks_as_dicts = [task.__dict__ for task in self.planner.todas_las_tareas]
             with open(filepath, 'w', encoding='utf-8') as f: json.dump(tasks_as_dicts, f, indent=4, ensure_ascii=False)
             messagebox.showinfo("Éxito", f"Tareas guardadas en {os.path.basename(filepath)}")
         except Exception as e: messagebox.showerror("Error al Guardar", f"No se pudo guardar el archivo: {e}")
 
     def load_tasks(self, path=None):
+         # Permite al usuario cargar una lista de tareas desde un archivo JSON.
         if not path: path = filedialog.askopenfilename(filetypes=[("JSON files", "*.json")])
         if not path or not os.path.exists(path): return
         try:
@@ -133,6 +150,7 @@ class TaskFitApp:
         except Exception as e: messagebox.showerror("Error al Cargar", f"El archivo no es un dataset de tareas válido: {e}")
 
     def cargar_configuracion_inicial(self):
+        # Carga los horarios del usuario desde 'config.json' al iniciar.
         if not os.path.exists(self.config_path): create_default_config_file(self.config_path)
         self.load_config()
 

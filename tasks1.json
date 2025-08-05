@@ -1,0 +1,152 @@
+[
+    {
+        "nombre": "Despertar y meditar 15 min",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 15,
+        "lugar": "cuarto",
+        "prioridad": 3,
+        "bloque_horario": "mañana",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Desayuno y café",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 25,
+        "lugar": "cocina",
+        "prioridad": 3,
+        "bloque_horario": "mañana",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Traslado a la oficina/trabajo",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 30,
+        "lugar": "transporte",
+        "prioridad": 3,
+        "bloque_horario": "mañana_fin",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Cena ligera",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 30,
+        "lugar": "cocina",
+        "prioridad": 3,
+        "bloque_horario": "tarde_inicio",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Responder emails CRÍTICOS",
+        "frecuencia": "diaria",
+        "esfuerzo": 2,
+        "duracion": 20,
+        "lugar": "oficina",
+        "prioridad": 3,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Avanzar en proyecto principal",
+        "frecuencia": "diaria",
+        "esfuerzo": 4,
+        "duracion": 90,
+        "lugar": "oficina",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Organizar agenda de mañana",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 15,
+        "lugar": "oficina",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Ejercicio de alta intensidad",
+        "frecuencia": "diaria",
+        "esfuerzo": 5,
+        "duracion": 50,
+        "lugar": "gimnasio",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "entre_semana"
+    },
+    {
+        "nombre": "Limpieza rápida de cocina",
+        "frecuencia": "diaria",
+        "esfuerzo": 2,
+        "duracion": 15,
+        "lugar": "cocina",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Leer por placer",
+        "frecuencia": "diaria",
+        "esfuerzo": 1,
+        "duracion": 30,
+        "lugar": "cuarto",
+        "prioridad": 1,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "cualquier_dia"
+    },
+    {
+        "nombre": "Cocina en lotes para la semana",
+        "frecuencia": "semanal",
+        "esfuerzo": 4,
+        "duracion": 75,
+        "lugar": "cocina",
+        "prioridad": 3,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "fin_de_semana"
+    },
+    {
+        "nombre": "Lavar, secar y doblar ropa",
+        "frecuencia": "semanal",
+        "esfuerzo": 3,
+        "duracion": 120,
+        "lugar": "lavanderia",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "fin_de_semana"
+    },
+    {
+        "nombre": "Compras del supermercado",
+        "frecuencia": "semanal",
+        "esfuerzo": 3,
+        "duracion": 90,
+        "lugar": "supermercado",
+        "prioridad": 2,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "fin_de_semana"
+    },
+    {
+        "nombre": "Limpieza profunda de baños",
+        "frecuencia": "quincenal",
+        "esfuerzo": 5,
+        "duracion": 45,
+        "lugar": "baño",
+        "prioridad": 1,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "fin_de_semana"
+    },
+    {
+        "nombre": "Revisión de presupuesto y finanzas",
+        "frecuencia": "mensual",
+        "esfuerzo": 2,
+        "duracion": 40,
+        "lugar": "oficina",
+        "prioridad": 3,
+        "bloque_horario": "cualquiera",
+        "tipo_dia": "fin_de_semana"
+    }
+]   
